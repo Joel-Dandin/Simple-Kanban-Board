@@ -2,6 +2,8 @@
 
 A desktop-oriented task planner built with Next.js, React, and Tauri. It combines a status-based Kanban board with task planning, time tracking, a timer, summary dashboard, and configurable work hours. Tasks, plans, time entries, and settings are stored in a local SQLite database through the Tauri SQL plugin.
 
+![Kanban board with sample tasks](docs/screenshot.png)
+
 ## Features
 
 - Organize tasks into To Do, In Progress, and Done columns.
